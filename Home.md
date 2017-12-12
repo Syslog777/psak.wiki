@@ -30,7 +30,8 @@ The majority of revisions will involve simple code such as updating shebangs and
 
 # Project payload list
 > A list of frameworks to use to design deliverable payloads for penetration testers. 
-- [PowerSploit]: PowerSploit is a collection of Microsoft PowerShell modules that can be used to aid penetration testers during all phases of an assessment. PowerSploit is comprised of the following modules and scripts:
+- [PowerSploit]: PowerSploit is a collection of Microsoft PowerShell modules that can be used to aid penetration testers during all phases of an assessment.
+-  [Offensive-Security Exploit database][exploit-database]: an official repository of The Exploit Database, a project sponsored by Offensive Security
 
    [powersploit]: <https://github.com/PowerShellMafia/PowerSploit>
    [waf]: <https://github.com/EnableSecurity/wafw00f>
@@ -41,4 +42,5 @@ The majority of revisions will involve simple code such as updating shebangs and
    [finmap]: <https://github.com/kurobeats/fimap>
    [NoSql]: <https://github.com/codingo/NoSQLMap>
    [webscrnshot]: <https://github.com/maaaaz/webscreenshot>
+   [exploit-database]: <https://github.com/offensive-security/exploit-database>
    
