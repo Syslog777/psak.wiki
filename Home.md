@@ -1,5 +1,9 @@
 # PSAK  
+
 [![N|Solid](https://www.python.org/static/community_logos/python-powered-w-100x40.png)](https://nodesource.com/products/nsolid)
+[![GitHub forks](https://img.shields.io/github/forks/badges/shields.svg?style=social&label=Fork)](https://github.com/Syslog777/psak/) [![Python 3.6](https://img.shields.io/badge/Python-3.6-00BFFF.svg)](https://www.python.org/downloads/release/python-363/) [![License](https://img.shields.io/dub/l/vibe-d.svg)](https://github.com/Syslog777/psak/)
+
+
 
 PSAK is a project that targets a very specific audience - Kali Linux users who are interested in pen-testing. While the target OS is Kali Linux, other Linux OS users are welcome to use our software. However, due to the myriad of bugs caused by "other" Linux operating systems, PSAK developers will only support Kali Linux distributions.
 
