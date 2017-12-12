@@ -10,13 +10,13 @@ security-oriented application into it. In addition, to remain relevant means to 
 
 # Project intergration list
 
-  - MitmAP, a [python program][mitmAP] to create a fake AP and sniff data
+  - [MitmAP][mitmAP]: a python program to create a fake AP and sniff data
   - SSH [man-in-the-middle tool][sshMitm]
-  - TLS Prober, a [tool][tlsprober] for identifying the implementation in use by SSL/TLS servers
-  - 
+  - [TLS Prober][tlsprober]: a toolfor identifying the implementation in use by SSL/TLS servers
+  - [Tplmap][tplMap]: exploit Code Injection and Server-Side Template Injection vulnerabilities
 
 
-
+   [tplMap]: <https://github.com/epinna/tplmap>
    [mitmAP]: <https://github.com/xdavidhu/mitmAP>
    [sshMitm]: <https://github.com/jtesta/ssh-mitm>
    [tlsprober]: <https://github.com/WestpointLtd/tls_prober>
