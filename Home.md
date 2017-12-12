@@ -8,7 +8,11 @@ PSAK must be developed with inexperience in mind while maintaining functional dy
 PSAK must be modular and easily expandable. This is because the founding developers cannot possibly integrate every single Linux-based 
 security-oriented application into it. In addition, to remain relevant means to expand and grow. PSAK will not be a project to invest in as a developer or a user if it does not evolve in a positive manner. Some tools stagnate in their development, causing users to shy away from them and developers to ignore them. Clearly, the ability to evolve is crucial to PSAK's relevancy in the years to come.
 
+
+
 # Project intergration list
+
+> Some of the tools that PSAK will implement will come from broken repositories. Before each tool is added, a stable branch will have to be produced.
 
   - [MitmAP][mitmAP]: a python program to create a fake AP and sniff data
   - SSH [man-in-the-middle tool][sshMitm]
