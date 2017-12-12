@@ -20,12 +20,15 @@ The majority of revisions will involve simple code such as updating shebangs and
   - [TLS Prober][tlsprober]: a toolfor identifying the implementation in use by SSL/TLS servers
   - [Tplmap][tplMap]: exploit Code Injection and Server-Side Template Injection vulnerabilities
   - [WAFW00F][waf]: identifies and fingerprints Web Application Firewall (WAF) products.
+  - [Finmap][finmap]: find, prepare, audit, exploit and even google automatically for local and remote file inclusion bugs within webapps in python
+ 
 
    [waf]: <https://github.com/EnableSecurity/wafw00f>
    [tplMap]: <https://github.com/epinna/tplmap>
    [mitmAP]: <https://github.com/xdavidhu/mitmAP>
    [sshMitm]: <https://github.com/jtesta/ssh-mitm>
    [tlsprober]: <https://github.com/WestpointLtd/tls_prober>
+   [finmap]: <https://github.com/kurobeats/fimap>
    
    
    
