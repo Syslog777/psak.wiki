@@ -12,7 +12,7 @@ security-oriented application into it. In addition, to remain relevant means to 
 
 # Project intergration list
 
-> Some of the tools that PSAK will implement will come from broken repositories. Before each tool is added, a stable branch will have to be produced.
+> Some of the tools that PSAK will implement will come from broken repositories. Before each tool is added, a stable fork of each individual tool will be required.
 
   - [MitmAP][mitmAP]: a python program to create a fake AP and sniff data
   - SSH [man-in-the-middle tool][sshMitm]
