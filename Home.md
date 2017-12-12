@@ -26,7 +26,13 @@ The majority of revisions will involve simple code such as updating shebangs and
   - [WAFW00F][waf]: identifies and fingerprints Web Application Firewall (WAF) products.
   - [Finmap][finmap]: find, prepare, audit, exploit and even google automatically for local and remote file inclusion bugs within webapps in python
  - [NoSQLMap][NoSql]: audit as well as automate injection attacks while exploiting default configuration weaknesses in NoSQL databases and web applications using NoSQL
+ - [Webscreenshot][webscrnshot]: A simple script to screenshot a list of websites, based on the url-to-image phantomjs script.
 
+# Project payload list
+> A list of frameworks to use to design deliverable payloads for penetration testers. 
+- [PowerSploit]: PowerSploit is a collection of Microsoft PowerShell modules that can be used to aid penetration testers during all phases of an assessment. PowerSploit is comprised of the following modules and scripts:
+
+   [powersploit]: <https://github.com/PowerShellMafia/PowerSploit>
    [waf]: <https://github.com/EnableSecurity/wafw00f>
    [tplMap]: <https://github.com/epinna/tplmap>
    [mitmAP]: <https://github.com/xdavidhu/mitmAP>
@@ -34,5 +40,5 @@ The majority of revisions will involve simple code such as updating shebangs and
    [tlsprober]: <https://github.com/WestpointLtd/tls_prober>
    [finmap]: <https://github.com/kurobeats/fimap>
    [NoSql]: <https://github.com/codingo/NoSQLMap>
-   
+   [webscrnshot]: <https://github.com/maaaaz/webscreenshot>
    
