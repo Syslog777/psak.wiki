@@ -17,7 +17,7 @@ PSAK must be modular and easily expandable.  This is because the founding develo
 
 > Some of the tools that PSAK will implement will come from broken repositories. Before each tool is added, a stable fork of each individual tool will be required.
 The majority of revisions will involve simple code such as updating shebangs and octal notation (Python).
-
+  - [DHCPTakeover][dhcpTake]: a python module that sets up a dhcp server using Scapy
   - [MitmAP][mitmAP]: a python program to create a fake AP and sniff data
   - [SSH-mitm][sshMitm] SSH man-in-the-middle tool 
   - [TLS Prober][tlsprober]: a toolfor identifying the implementation in use by SSL/TLS servers
@@ -32,6 +32,7 @@ The majority of revisions will involve simple code such as updating shebangs and
 - [PowerSploit]: PowerSploit is a collection of Microsoft PowerShell modules that can be used to aid penetration testers during all phases of an assessment.
 -  [Offensive-Security Exploit database][exploit-database]: an official repository of The Exploit Database, a project sponsored by Offensive Security
 
+   [dhcpTake]: <https://github.com/david415/dhcptakeover>
    [powersploit]: <https://github.com/PowerShellMafia/PowerSploit>
    [waf]: <https://github.com/EnableSecurity/wafw00f>
    [tplMap]: <https://github.com/epinna/tplmap>
