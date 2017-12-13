@@ -30,7 +30,8 @@ The majority of revisions will involve simple code such as updating shebangs and
 # Project payload list
 > A list of frameworks to use to design deliverable payloads for penetration testers. 
 - [PowerSploit]: PowerSploit is a collection of Microsoft PowerShell modules that can be used to aid penetration testers during all phases of an assessment.
--  [Offensive-Security Exploit database][exploit-database]: an official repository of The Exploit Database, a project sponsored by Offensive Security
+- [Offensive-Security Exploit database][exploit-database]: an official repository of The Exploit Database, a project sponsored by Offensive Security
+- [DHCPig][dhcpig]: initiates an advanced DHCP exhaustion attack
 
    [dhcpTake]: <https://github.com/david415/dhcptakeover>
    [powersploit]: <https://github.com/PowerShellMafia/PowerSploit>
@@ -43,5 +44,6 @@ The majority of revisions will involve simple code such as updating shebangs and
    [NoSql]: <https://github.com/codingo/NoSQLMap>
    [webscrnshot]: <https://github.com/maaaaz/webscreenshot>
    [exploit-database]: <https://github.com/offensive-security/exploit-database>
+   [dhcpig]: <https://github.com/kamorin/DHCPig>
    [slowloris]: <https://github.com/gkbrk/slowloris>
    
