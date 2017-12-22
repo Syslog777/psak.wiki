@@ -46,4 +46,6 @@ The majority of revisions will involve simple code such as updating shebangs and
    [exploit-database]: <https://github.com/offensive-security/exploit-database>
    [dhcpig]: <https://github.com/kamorin/DHCPig>
    [slowloris]: <https://github.com/gkbrk/slowloris>
+
+Quick note: type `#python3 setup.py sdist upload` to upload a version of psak to pypi
    
