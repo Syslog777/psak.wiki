@@ -4,7 +4,9 @@ understanding of software develpment and Python 3.
 
 PSAK Package  | Description
 ------------- | -------------
-psak.psak_core  | holds all of PSAK's functional modules and packages
-psak.psak_exceptions  | houses PSAK's exception types while importing individual exception modules from the psak_core.modules package
-psak.psak_core.modules  | holds all available integrated exploit modules
-psak.README.md | gives an overvie of PSAK and links to the PSAK wiki
+psak_project.psak_core | holds the psak project
+psak_project.modules | holds each psak exploit module package
+psak_project.psak_exceptions | holds psak exception classes
+psak_project.setup.py | installs psak 
+
+
