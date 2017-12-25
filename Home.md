@@ -12,6 +12,29 @@ PSAK must be developed with inexperience in mind while maintaining functional dy
 PSAK must be modular and easily expandable.  This is because the founding developers cannot possibly integrate every single Linux-based security-oriented application into it.  In addition, to remain relevant means to expand and grow.    PSAK will not be a project to invest in as a developer or a user if it does not evolve in a positive manner.  Some tools stagnate in their development, causing users to shy away from them and developers to ignore them.  Clearly, the ability to evolve is crucial to PSAK's relevancy in the years to come.
 
 
+### PSAK Framework
+PSAK is simple to intergrate with, provided a intermediate
+understanding of software develpment and Python 3.
+
+PSAK Package  | Description
+------------- | -------------
+psak_core | holds the psak project
+modules | holds each psak exploit module package
+psak_exceptions | holds psak exception classes
+setup.py | psak installation file 
+
+### Adding modules to psak
+* All code must closely follow the Google Python style at 
+guide https://google.github.io/styleguide/pyguide.html
+* Always add a __init__.py file to python packages or they will not be added to the 
+project installation package list
+* Specify a class for your exploit. This allows for a more dynamic system and adheres to
+the psak framework
+* Place your module package in psak_project.modules
+* Do not add ```if __name__ == '__main__':
+    main()``` to your module. That is solely for the main module located in psak_core.driver.psak
+
+
 
 # Project intergration list
 
