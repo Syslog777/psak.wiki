@@ -4,10 +4,10 @@ understanding of software develpment and Python 3.
 
 PSAK Package  | Description
 ------------- | -------------
-psak_project.psak_core | holds the psak project
-psak_project.modules | holds each psak exploit module package
-psak_project.psak_exceptions | holds psak exception classes
-psak_project.setup.py | installs psak 
+psak_core | holds the psak project
+modules | holds each psak exploit module package
+psak_exceptions | holds psak exception classes
+setup.py | psak installation file 
 
 ### Adding modules to psak
 * All code must closely follow the Google Python style at 
@@ -18,5 +18,4 @@ project installation package list
 the psak framework
 * Place your module package in psak_project.modules
 * Do not add ```if __name__ == '__main__':
-    main()``` to your module. That is for the main module located in psak_core.driver.psak
-
+    main()``` to your module. That is solely for the main module located in psak_core.driver.psak
