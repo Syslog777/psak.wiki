@@ -31,7 +31,8 @@ the psak framework
     yourObject = yourObject()
     yourObject.main_function()
 ```
-
+* Use parser.add_argument('--your-module', help='help message') to add
+a quick help message for your module
 
 # Project intergration list
 
