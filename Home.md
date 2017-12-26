@@ -72,5 +72,5 @@ The majority of revisions will involve simple code such as updating shebangs and
    [slowloris]: <https://github.com/gkbrk/slowloris>
    [DHCP-starvation]: <http://cabeggar.github.io/2016/02/21/DHCP-starvation-with-ScaPy/>
    [Scapy-Attacks]: <http://www.secdev.org/conf/scapy_csw05.pdf>
-Quick note: type `#python3 setup.py sdist upload` to upload a version of psak to pypi
+
    
