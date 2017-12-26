@@ -48,8 +48,8 @@ The majority of revisions will involve simple code such as updating shebangs and
  - [NoSQLMap][NoSql]: audit as well as automate injection attacks while exploiting default configuration weaknesses in NoSQL databases and web applications using NoSQL
  - [Webscreenshot][webscrnshot]: A simple script to screenshot a list of websites, based on the url-to-image phantomjs script.
  - [Slowloris][slowloris]: an HTTP Denial of Service attack that affects threaded servers (Completed)
- - [DHCP-Starvation][DHCP-starvation]: DHCP starvation attack (Intergration in progress)
- - [Scapy-Attacks][Scapy-Attacks]: scapy based attack research
+ - [DHCP-Starvation][DHCP-starvation]: DHCP starvation attack 
+ - [Scapy-Attacks][Scapy-Attacks]: scapy based attack research (Intergration in progress)
 # Project payload list
 > A list of frameworks to use to design deliverable payloads for penetration testers. 
 - [PowerSploit][powersploit]: PowerSploit is a collection of Microsoft PowerShell modules that can be used to aid penetration testers during all phases of an assessment.
