@@ -47,12 +47,15 @@ The majority of revisions will involve simple code such as updating shebangs and
   - [Finmap][finmap]: find, prepare, audit, exploit and even google automatically for local and remote file inclusion bugs within webapps in python
  - [NoSQLMap][NoSql]: audit as well as automate injection attacks while exploiting default configuration weaknesses in NoSQL databases and web applications using NoSQL
  - [Webscreenshot][webscrnshot]: A simple script to screenshot a list of websites, based on the url-to-image phantomjs script.
- - [Slowloris][slowloris]: an HTTP Denial of Service attack that affects threaded servers
+ - [Slowloris][slowloris]: an HTTP Denial of Service attack that affects threaded servers (Completed)
+ - [DHCP-Starvation][DHCP-starvation]: DHCP starvation attack (Intergration in progress)
+
 # Project payload list
 > A list of frameworks to use to design deliverable payloads for penetration testers. 
-- [PowerSploit]: PowerSploit is a collection of Microsoft PowerShell modules that can be used to aid penetration testers during all phases of an assessment.
+- [PowerSploit][powersploit]: PowerSploit is a collection of Microsoft PowerShell modules that can be used to aid penetration testers during all phases of an assessment.
 - [Offensive-Security Exploit database][exploit-database]: an official repository of The Exploit Database, a project sponsored by Offensive Security
 - [DHCPig][dhcpig]: initiates an advanced DHCP exhaustion attack
+
 
    [dhcpTake]: <https://github.com/david415/dhcptakeover>
    [powersploit]: <https://github.com/PowerShellMafia/PowerSploit>
@@ -67,6 +70,7 @@ The majority of revisions will involve simple code such as updating shebangs and
    [exploit-database]: <https://github.com/offensive-security/exploit-database>
    [dhcpig]: <https://github.com/kamorin/DHCPig>
    [slowloris]: <https://github.com/gkbrk/slowloris>
+   [DHCP-starvation]: <http://cabeggar.github.io/2016/02/21/DHCP-starvation-with-ScaPy/>
 
 Quick note: type `#python3 setup.py sdist upload` to upload a version of psak to pypi
    
