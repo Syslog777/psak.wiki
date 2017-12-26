@@ -49,7 +49,7 @@ The majority of revisions will involve simple code such as updating shebangs and
  - [Webscreenshot][webscrnshot]: A simple script to screenshot a list of websites, based on the url-to-image phantomjs script.
  - [Slowloris][slowloris]: an HTTP Denial of Service attack that affects threaded servers (Completed)
  - [DHCP-Starvation][DHCP-starvation]: DHCP starvation attack (Intergration in progress)
-
+ - [Scapy-Attacks][Scapy-Attacks]: scapy based attack research
 # Project payload list
 > A list of frameworks to use to design deliverable payloads for penetration testers. 
 - [PowerSploit][powersploit]: PowerSploit is a collection of Microsoft PowerShell modules that can be used to aid penetration testers during all phases of an assessment.
@@ -71,6 +71,6 @@ The majority of revisions will involve simple code such as updating shebangs and
    [dhcpig]: <https://github.com/kamorin/DHCPig>
    [slowloris]: <https://github.com/gkbrk/slowloris>
    [DHCP-starvation]: <http://cabeggar.github.io/2016/02/21/DHCP-starvation-with-ScaPy/>
-
+   [Scapy-Attacks]: <http://www.secdev.org/conf/scapy_csw05.pdf>
 Quick note: type `#python3 setup.py sdist upload` to upload a version of psak to pypi
    
