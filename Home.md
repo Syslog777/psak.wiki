@@ -14,23 +14,23 @@ exploit_modules | holds each psak exploit module package
 setup.py | psak installation file 
 
 ### Adding modules to psak
-* All code must closely follow the Google Python style at 
+1. All code must closely follow the Google Python style at 
 guide https://google.github.io/styleguide/pyguide.html
-* Always add a __init__.py file to python packages or they will not be added to the 
+2. Always add a __init__.py file to python packages or they will not be added to the 
 project installation package list
-* Specify a class for your exploit. This allows for a more dynamic system and adheres to
+3. Specify a class for your exploit. This allows for a more dynamic system and adheres to
 the psak framework
-* Place your module package in psak_src.modules
-* Do not add ```if __name__ == '__main__':
+4. Place your module package in psak_src.modules
+5. Do not add ```if __name__ == '__main__':
     main()``` to your module. That is solely for the main module located in psak_src.psak.py
-* In psak_core.driver.psak add the following in terms of sudo code to append to psak's arguments
+6. In psak_src.psak add the following in terms of sudo code to append to psak's arguments
 ```python3
  if sys.argv[1] == '--your-module'
     from modules.your_packages.your_core.your_module import YourClass
     yourObject = yourObject()
     yourObject.main_function()
 ```
-* Use parser.add_argument('--your-module', help='help message') to add
+7. Use parser.add_argument('--your-module', help='help message') to add
 a quick help message for your module
 
 # Project intergration list
