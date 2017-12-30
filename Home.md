@@ -22,7 +22,7 @@ project installation package list
 the psak framework
 * Place your module package in psak_src.modules
 * Do not add ```if __name__ == '__main__':
-    main()``` to your module. That is solely for the main module located in psak_core.driver.psak
+    main()``` to your module. That is solely for the main module located in psak_src.psak.py
 * In psak_core.driver.psak add the following in terms of sudo code to append to psak's arguments
 ```python3
  if sys.argv[1] == '--your-module'
