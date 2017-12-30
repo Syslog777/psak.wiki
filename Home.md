@@ -9,9 +9,8 @@ understanding of software develpment and Python 3.
 
 PSAK Package  | Description
 ------------- | -------------
-psak_core | holds the psak project
-modules | holds each psak exploit module package
-psak_exceptions | holds psak exception classes
+psak_src | holds the psak project
+exploit_modules | holds each psak exploit module package
 setup.py | psak installation file 
 
 ### Adding modules to psak
@@ -21,7 +20,7 @@ guide https://google.github.io/styleguide/pyguide.html
 project installation package list
 * Specify a class for your exploit. This allows for a more dynamic system and adheres to
 the psak framework
-* Place your module package in psak_project.modules
+* Place your module package in psak_src.modules
 * Do not add ```if __name__ == '__main__':
     main()``` to your module. That is solely for the main module located in psak_core.driver.psak
 * In psak_core.driver.psak add the following in terms of sudo code to append to psak's arguments
@@ -50,13 +49,14 @@ The majority of revisions will involve simple code such as updating shebangs and
  - [Slowloris][slowloris]: an HTTP Denial of Service attack that affects threaded servers (Completed)
  - [DHCP-Starvation][DHCP-starvation]: DHCP starvation attack 
  - [Scapy-Attacks][Scapy-Attacks]: scapy based attack research (Intergration in progress)
+ - [Ddos database][ddosd]: Ddos knowledge database ((Intergration in progress))
 # Project payload list
 > A list of frameworks to use to design deliverable payloads for penetration testers. 
 - [PowerSploit][powersploit]: PowerSploit is a collection of Microsoft PowerShell modules that can be used to aid penetration testers during all phases of an assessment.
 - [Offensive-Security Exploit database][exploit-database]: an official repository of The Exploit Database, a project sponsored by Offensive Security
 - [DHCPig][dhcpig]: initiates an advanced DHCP exhaustion attack
 
-
+   [ddosd]: <https://security.radware.com/ddos-knowledge-center/ddospedia/>
    [dhcpTake]: <https://github.com/david415/dhcptakeover>
    [powersploit]: <https://github.com/PowerShellMafia/PowerSploit>
    [waf]: <https://github.com/EnableSecurity/wafw00f>
